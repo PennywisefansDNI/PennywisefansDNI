@@ -1,4 +1,4 @@
-pfp by @pawchump!!!!!! yayy!! Christmas jellyfish
+pfp by @pawchump
 
 <!--
 **PennywisefansDNI/PennywisefansDNI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
